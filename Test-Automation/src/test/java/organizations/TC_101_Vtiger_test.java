@@ -11,6 +11,7 @@ import generic_utility.Listeners_Utility;
 import object_repository.Homepage;
 @Listeners(Listeners_Utility.class)
 public class TC_101_Vtiger_test extends BaseClass{
+	@Test
 public void clickonorganizations()
 {
 Homepage hp=new Homepage(driver);

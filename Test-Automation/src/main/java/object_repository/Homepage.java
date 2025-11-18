@@ -46,4 +46,15 @@ public class Homepage {
 	public WebElement getContactslink() {
 		return contactslink;
 	}
+	
+	@FindBy (linkText = "Products")
+	private WebElement productslink;
+
+	public WebElement getSignoutlink() {
+		return signoutlink;
+	}
+
+	public WebElement getProductslink() {
+		return productslink;
+	}
 }
